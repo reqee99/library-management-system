@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Library Management System</title>
+    <link href="/src/index.css" rel="stylesheet" />
+    <script defer type="module" src="/src/main.js"></script>
+  </head>
+  <body class="bg-gray-100 p-6 space-y-6 ">
+    <div class="max-w-4xl mx-auto ">
+      <h1 class="text-3xl font-bold text-center">Library Management System</h1>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow max-w-4xl mx-auto ">
+      <label for="chooseMemeberView" class="text-lg font-semibold">Choose View</label>
+      <select id="chooseMemeberView" class="block w-full mt-2 p-2 border rounded">
+        <option value="member">Member View</option>
+        <option value="admin">Admin View</option>
+      </select>
+    </div>
+
+    <!-- Admin Add New Book -->
+     <section id="adminAddBookSection" class="bg-white p-6 rounded shadow max-w-4xl mx-auto ">
+      <h2 class="text-lg font-semibold">Add New Book</h2>
+      <form id="bookForm" class="flex flex-col gap-2 p-4 bg-gray-100 rounded mt-2">
+        <div>
+          <label for="title">Title</label>
+          <input type="text" id="title" placeholder="Enter Book Title" class="block w-full rounded mt-1 border p-3" required>
+        </div>
+        <div>
+          <lable for="author">Author</lable>
+          <input type="text" id="author" placeholder="Enter Author Name" class="block w-full rounded mt-1 border p-3" required>
+        </div>
+        <div>
+          <label for="genre">Genre</label>
+          <input type="text" id="genre" placeholder="Enter Genre" class="block w-full rounded mt-1 border p-3" required>
+        </div>
+        <div class="mx-auto">
+          <button type="submit" class="bg-amber-800 text-white py-3 px-8 w-fit rounded">Add Book</button>
+        </div>
+      </form>
+     </section>
+
+     <!-- Available Books -->
+      <section id="availableSection" class="bg-white p-6 rounded shadow max-w-4xl mx-auto ">
+        <h2 class="text-lg font-semibold">Available Books</h2>
+        <ul id="bookList" class="space-y-2"></ul>
+      </section>
+
+      <!-- Borrowed Books -->
+      <section id="borrowedSection" class="bg-white p-6 rounded shadow max-w-4xl mx-auto ">
+        <h2 class="text-lg font-semibold">Borrowed Books</h2>
+        <ul id="borrowedList" class="space-y-2"></ul>
+      </section>
+  </body>
+</html>
